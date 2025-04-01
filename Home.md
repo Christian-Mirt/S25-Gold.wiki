@@ -1,4 +1,4 @@
-**Authors:** 
+**Authors:** Kayla Tucker, 
 
 Welcome to the Productive Places wiki!
 
