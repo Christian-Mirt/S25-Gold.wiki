@@ -1,5 +1,15 @@
 **Authors:** Kayla Tucker, Michael Evans
 
+# Places Page
+## Sorting: by rating, A-Z
+## Shows amenities
+## Shows reviews
+## Favorites
+### Adding
+### Unadding 
+## Search by Filter
+
+
 # User Account
 ## Forgot Password
 
