@@ -31,7 +31,7 @@ To refine your search, use the dropdown filters to sort by ratings, hours, WiFi 
 IMG
 
 # 2. Profile Page
-Displays favorites, reviews, allows users to reset their password, and photo for the respective user.
+Displays favorites, reviews, allows users to reset their password, and a photo for the respective user.
 
 IMG
 
