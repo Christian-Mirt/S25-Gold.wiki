@@ -39,6 +39,16 @@ IMG
 
 IMG 
 
+Go to your profile page
+
+Select the “Reset your password” link
+
+Type in your new password 
+
+Click the “Reset Password” button
+
+(Once you're done is will let you go back to the login page to test your password)
+
 ## 2.2 Favorites
 ## 2.3 Sign-In
 ### Forgot Password
