@@ -85,6 +85,31 @@ To create an account, enter your first name, last name, email, and password in t
 
 # 3. Photos Page
 ## 3.1 Upload Profile Photo
+
+From the Profile page, under the “Upload a Photo” section, click on “Choose File”
+
+IMG
+
+Select an image file (.jpg, .png, etc)
+
+IMG
+
+Select “Open”
+
+IMG
+
+The file name should appear next to the “Choose File” button
+
+IMG
+
+Click the “Upload Photo” button 
+
+IMG
+
+The photo uploaded should be displayed as the user’s new profile photo.
+
+IMG
+
 ## 3.2 Add photo to review
 
 # 4. Review Page
