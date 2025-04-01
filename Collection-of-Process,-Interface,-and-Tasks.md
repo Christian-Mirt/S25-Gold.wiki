@@ -69,6 +69,15 @@ An email will be sent to the address with a temporary password that can be used 
 
 # 4. Review Page
 ## 4.1 Submit a review
+To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
+
+IMG
+
+Using this form, you can find the place you would like to leave a review on by typing the name of the place in the place field of the form. A drop down menu will appear with all of the places that match your search.
+
+IMG
+
+
 ## 4.2 User submitted data
 ## 4.3 Other submitted data
 
