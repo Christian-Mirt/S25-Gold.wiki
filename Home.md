@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes, Michael Evans
+**Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes, Michael Evans, Yomna Elmousalami
 
 Welcome to the Productive Places wiki!
 
