@@ -1,6 +1,6 @@
 **Authors:** Kayla Tucker, Michael Evans
 
-# Places Page
+# 1. Places Page
 ## Sorting: by rating, A-Z
 ## Shows amenities
 ## Shows reviews
@@ -11,7 +11,7 @@ To select a place you like, from your profile page, select "all places," select 
 ## Search by Filter
 
 
-# Profile Page
+# 2. Profile Page
 Displays favorites, reviews, and photo for the respective user
 ## Favorites
 ## Sign-In
@@ -27,10 +27,10 @@ An email will be sent to the address with a temporary password that can be used 
 
 ## Sign-Up
 
-# Photos Page
+# 3. Photos Page
 ## Upload Profile Photo
 ## Add photo to review
 
-# Review Page
+# 4. Review Page
 ## To submit a review
 
