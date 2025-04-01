@@ -101,8 +101,6 @@ Click the “Upload Photo” button
 
 The photo uploaded should be displayed as the user’s new profile photo.
 
-## 3.2 Add photo to review
-
 # 4. Review Page
 ## 4.1 Submit a review
 To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
