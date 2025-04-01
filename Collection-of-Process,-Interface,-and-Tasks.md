@@ -26,3 +26,11 @@ An email will be sent to the address with a temporary password that can be used 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743542739/Screenshot_2025-04-01_at_5.20.53_PM_nqbk1c.png)
 
 ## Sign-Up
+
+# Photos
+## Upload Profile Photo
+## Add photo to review
+
+# Review
+## To submit a review
+
