@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami
+**Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami, Denise Dela Cruz
 
 # 1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
