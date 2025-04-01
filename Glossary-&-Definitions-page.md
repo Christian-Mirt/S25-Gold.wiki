@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes
+**Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes, Yomna Elmousalami
 
  API (Application Programming Interface): A set of rules that allows two software applications to communicate with each other and exchange data. 
 
