@@ -50,7 +50,23 @@ Click the “Reset Password” button
 (Once you're done is will let you go back to the login page to test your password)
 
 ## 2.2 Favorites
+
+IMG
+
+To add a place to your favorites, click the heart icon next to a place in the Places tab.
+
+IMG
+
+Return to your profile page and select "Your favorites." The place you selected should now appear in your favorites list.
+
+If you want to remove the place from your favorites, you can simply click the remove button
+
 ## 2.3 Sign-In
+
+IMG
+
+To log in, enter your email address and password in the provided fields.
+
 ### Forgot Password
 
 To login without a password, enter your email into the sign in page and click _Forgot Password?_
@@ -62,6 +78,10 @@ An email will be sent to the address with a temporary password that can be used 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743542739/Screenshot_2025-04-01_at_5.20.53_PM_nqbk1c.png)
 
 ## 2.3 Sign-Up
+
+IMG
+
+To create an account, enter your first name, last name, email, and password in the sign-up form.
 
 # 3. Photos Page
 ## 3.1 Upload Profile Photo
