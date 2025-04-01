@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami, Denise Dela Cruz
+**Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami, Denise Dela Cruz, Chanze McDowell
 
 # 1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
@@ -87,11 +87,7 @@ From the Profile page, under the “Upload a Photo” section, click on “Choos
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545532/profile_no_photo_upload_section_o82oia.png)
 
-Select an image file (.jpg, .png, etc)
-
-![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545533/profile_no_photo_upload_section_photo_select_qufxut.png)
-
-Select “Open”
+Select an image file (.jpg, .png, etc) and select “Open”
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545533/profile_no_photo_upload_section_photo_select_qufxut.png)
 
@@ -105,24 +101,13 @@ Click the “Upload Photo” button
 
 The photo uploaded should be displayed as the user’s new profile photo.
 
-IMG
-
 ## 3.2 Add photo to review
 
 # 4. Review Page
 ## 4.1 Submit a review
 To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
-
-IMG
-
-Using this form, you can find the place you would like to leave a review on by typing the name of the place in the place field of the form. A drop down menu will appear with all of the places that match your search.
-
-IMG
-
-Using this form, you can find the place you would like to leave a review on by typing the name of the place in the place field of the form. A drop down menu will appear with all of the places that match your search.
-
-IMG
-
+Using this form, you can find the place you would like to leave a review on by typing the name of the place in the place field of the form. A drop-down menu will appear with all of the places that match your search.
 In the content field of the form, you can leave a description of your experience with the place and include any specific information of what you liked and disliked about your experience. Below, you can also leave a 1-5 rating of the place in the rating field. Once you have finished your review, click on the submit button to save your review.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545213/Screenshot_2025-04-01_at_6.06.04_PM_bx9rhv.png)
+
