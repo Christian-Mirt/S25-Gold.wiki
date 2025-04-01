@@ -9,7 +9,7 @@ To select a place you like, from your profile page, select "all places," select 
 
 
 # 2. Profile Page
-Displays favorites, reviews, and photo for the respective user
+Displays favorites, reviews, allows users to reset their password, and photo for the respective user.
 ## 2.1 Favorites
 ## 2.2 Sign-In
 ### Forgot Password
