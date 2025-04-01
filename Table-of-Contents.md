@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker and Michael Evans
+**Authors:** Kayla Tucker, Jake Carosi Primes and Michael Evans
 
 **1. Home**
 * Introduction to the project
