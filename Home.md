@@ -6,14 +6,14 @@ Students and remote workers often struggle to find environments that foster prod
 
 Productive Places is a web application designed to help users find optimal workspaces efficiently. Key features include:
 
-Location-Based Search – Find work-friendly places nearby.
+* Location-Based Search – Find work-friendly places nearby.
 
-Advanced Filtering – Search based on Wi-Fi availability, noise levels, and other preferences.
+* Advanced Filtering – Search based on Wi-Fi availability, noise levels, and other preferences.
 
-Community Reviews & Ratings – Gain insights from user-generated feedback.
+* Community Reviews & Ratings – Gain insights from user-generated feedback.
 
-Real-Time Availability Updates – Avoid overcrowded or unavailable locations.
+* Real-Time Availability Updates – Avoid overcrowded or unavailable locations.
 
-Detailed Workspace Profiles – View comprehensive information on workspace amenities.
+* Detailed Workspace Profiles – View comprehensive information on workspace amenities.
 
 By integrating these features, Productive Places aims to streamline the process of finding ideal work environments, saving users time and improving productivity.
