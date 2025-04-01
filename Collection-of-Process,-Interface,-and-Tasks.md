@@ -17,7 +17,10 @@ IMG
 To make the table display each place in alphabetical order, click on the table header title **Place**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending.
 
 ## 1.2 Favorites
-To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
+To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page.
+
+To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
+
 ## 1.3 Search by Filter
 
 
