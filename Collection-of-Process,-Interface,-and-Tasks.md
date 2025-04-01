@@ -12,7 +12,7 @@ To select a place you like, from your profile page, select "all places," select 
 
 
 # Profile Page
-## Displays favorites, reviews, and photo for the respective user
+Displays favorites, reviews, and photo for the respective user
 ## Favorites
 ## Sign-In
 ### Forgot Password
