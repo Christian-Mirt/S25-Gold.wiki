@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Michael Evans
+**Authors:** Kayla Tucker, Michael Evans, Christain Mirt
 
 # 1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
@@ -19,7 +19,7 @@ To make the table display each place in alphabetical order, click on the table h
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545213/Screenshot_2025-04-01_at_6.06.04_PM_bx9rhv.png)
 
 To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
 
