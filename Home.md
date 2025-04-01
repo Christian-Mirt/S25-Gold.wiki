@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, 
+**Authors:** Kayla Tucker, Chanze McDowell
 
 Welcome to the Productive Places wiki!
 
