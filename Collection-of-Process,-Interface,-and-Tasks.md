@@ -10,6 +10,12 @@ This will display the catalog of places on the left side of the page and more de
 IMG
 
 ## 1.1 Sorting: by rating, A-Z
+To make the table display each place in order of overall rating, click on the table header titled **Rating**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending order respectively.
+
+IMG
+
+To make the table display each place in alphabetical order, click on the table header title **Place**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending.
+
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
 ## 1.3 Search by Filter
