@@ -2,8 +2,6 @@
 
 # 1. Places Page
 ## Sorting: by rating, A-Z
-## Shows amenities
-## Shows reviews
 ## Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
 ### Adding
