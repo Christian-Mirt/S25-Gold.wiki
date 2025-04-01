@@ -19,7 +19,7 @@ To make the table display each place in alphabetical order, click on the table h
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page.
 
-![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545213/Screenshot_2025-04-01_at_6.06.04_PM_bx9rhv.png)
+IMG
 
 To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
 
@@ -28,16 +28,16 @@ IMG
 ## 1.3 Search by Filter
 To refine your search, use the dropdown filters to sort by ratings, hours, WiFi availability, location, and amenities. 
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544513/Screenshot_2025-04-01_at_5.55.04_PM_fjcnrw.png)
 
 # 2. Profile Page
 Displays favorites, reviews, allows users to reset their password, and a photo for the respective user.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545532/profile_no_photo_huelxt.png)
 
 ## 2.1 Reset Password
 
-IMG 
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544694/Screenshot_2025-04-01_at_5.57.25_PM_xday44.png)
 
 Go to your profile page
 
@@ -63,7 +63,7 @@ If you want to remove the place from your favorites, you can simply click the re
 
 ## 2.3 Sign-In
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545022/Screenshot_2025-04-01_at_6.03.36_PM_qs0gis.png)
 
 To log in, enter your email address and password in the provided fields.
 
@@ -79,7 +79,7 @@ An email will be sent to the address with a temporary password that can be used 
 
 ## 2.3 Sign-Up
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545065/Screenshot_2025-04-01_at_6.04.20_PM_uyjpd2.png)
 
 To create an account, enter your first name, last name, email, and password in the sign-up form.
 
@@ -88,23 +88,23 @@ To create an account, enter your first name, last name, email, and password in t
 
 From the Profile page, under the “Upload a Photo” section, click on “Choose File”
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545532/profile_no_photo_upload_section_o82oia.png)
 
 Select an image file (.jpg, .png, etc)
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545533/profile_no_photo_upload_section_photo_select_qufxut.png)
 
 Select “Open”
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545533/profile_no_photo_upload_section_photo_select_qufxut.png)
 
 The file name should appear next to the “Choose File” button
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545534/profile_no_photo_upload_section_selected_pxe2zo.png)
 
 Click the “Upload Photo” button 
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545534/profile_no_photo_upload_section_upload_afwt2o.png)
 
 The photo uploaded should be displayed as the user’s new profile photo.
 
