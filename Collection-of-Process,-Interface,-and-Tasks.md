@@ -21,12 +21,6 @@ To select a place you like, from your profile page, select "all places," and sel
 
 ![](https://iili.io/3RMpaWv.png)
 
-To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
-
-![](https://iili.io/3RMpYzJ.png)
-
-![](https://iili.io/3RMp5ba.png)
-
 
 ## 1.3 Search by Filter
 To refine your search, use the dropdown filters to sort by ratings, hours, WiFi availability, location, and amenities. 
@@ -54,15 +48,15 @@ Click the “Reset Password” button
 
 ## 2.2 Favorites
 
-IMG
+On your profile page, select "Your favorites." Any place you select should appear in your favorites list.
 
-To add a place to your favorites, click the heart icon next to a place in the Places tab.
+To remove a favorite place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
 
-IMG
-
-Return to your profile page and select "Your favorites." The place you selected should now appear in your favorites list.
+![](https://iili.io/3RMpYzJ.png)
 
 If you want to remove the place from your favorites, you can simply click the remove button
+
+![](https://iili.io/3RMp5ba.png)
 
 ## 2.3 Sign-In
 
