@@ -77,7 +77,10 @@ Using this form, you can find the place you would like to leave a review on by t
 
 IMG
 
+Using this form, you can find the place you would like to leave a review on by typing the name of the place in the place field of the form. A drop down menu will appear with all of the places that match your search.
 
-## 4.2 User submitted data
-## 4.3 Other submitted data
+IMG
 
+In the content field of the form, you can leave a description of your experience with the place and include any specific information of what you liked and disliked about your experience. Below, you can also leave a 1-5 rating of the place in the rating field. Once you have finished your review, click on the submit button to save your review.
+
+IMG
