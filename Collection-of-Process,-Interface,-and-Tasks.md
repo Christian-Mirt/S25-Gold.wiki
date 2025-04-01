@@ -23,6 +23,8 @@ To select a place you like, from your profile page, select "all places," and sel
 
 To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
 
+![](https://iili.io/3RMpYzJ.png)
+
 ![](https://iili.io/3RMp5ba.png)
 
 
