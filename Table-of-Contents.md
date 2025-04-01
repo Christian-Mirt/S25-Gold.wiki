@@ -5,6 +5,8 @@
 * Key features
 
 2. Collection of Process, Interface, and Task pages
+* Places & Profile Management – Explore, sort, and favorite places, manage your profile, reset your password, and update your profile photo.
+* Reviews & Photos – Submit reviews, upload photos, and view user-submitted content.
 
 3. Glossary & Definitions page
 
