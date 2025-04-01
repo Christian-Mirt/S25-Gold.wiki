@@ -1,12 +1,12 @@
 **Authors:** Kayla Tucker, Michael Evans
 
 # 1. Places Page
-## Sorting: by rating, A-Z
-## Favorites
+## 1.1 Sorting: by rating, A-Z
+## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
 ### Adding
 ### Unadding 
-## Search by Filter
+## 1.3 Search by Filter
 
 
 # 2. Profile Page
