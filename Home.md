@@ -1,3 +1,5 @@
+![](https://iili.io/3RMOMHF.jpg)
+
 **Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes
 
 Welcome to the Productive Places wiki!
