@@ -27,10 +27,10 @@ An email will be sent to the address with a temporary password that can be used 
 
 ## Sign-Up
 
-# Photos
+# Photos Page
 ## Upload Profile Photo
 ## Add photo to review
 
-# Review
+# Review Page
 ## To submit a review
 
