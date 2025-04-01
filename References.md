@@ -1,4 +1,4 @@
-**Authors:** Kayla Tucker, Chanze McDowell, Yomna Elmousalami
+**Authors:** Kayla Tucker, Chanze McDowell, Yomna Elmousalami, Jake Carosi Primes
 
 Belk, W. (2017, March 16). 58% of high-performance employees say they need more quiet work spaces. https://www.cnbc.com/2017/03/15/58-of-high-performance-employees-say-they-need-more-quiet-work-spaces.html 
 
