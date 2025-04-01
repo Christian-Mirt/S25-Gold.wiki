@@ -4,8 +4,6 @@
 ## 1.1 Sorting: by rating, A-Z
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
-### Adding
-### Unadding 
 ## 1.3 Search by Filter
 
 
