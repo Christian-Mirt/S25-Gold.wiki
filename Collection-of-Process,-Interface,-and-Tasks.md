@@ -99,7 +99,13 @@ Click the “Upload Photo” button
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545534/profile_no_photo_upload_section_upload_afwt2o.png)
 
+A successful upload will generate a "Photo uploaded" message along with a thumbnail of the uploaded photo.
+
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743548278/photo_uploaded_eav3ue.png)
+
 The photo uploaded should be displayed as the user’s new profile photo.
+
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743548278/profile_photo_updated_a7ykci.png)
 
 # 4. Review Page
 ## 4.1 Submit a review
