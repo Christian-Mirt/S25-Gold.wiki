@@ -19,10 +19,16 @@ To make the table display each place in alphabetical order, click on the table h
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page.
 
+IMG
+
 To remove a place, go to the "Your favorites" tab on your profile page and click the "Remove" button next to the place. 
 
-## 1.3 Search by Filter
+IMG
 
+## 1.3 Search by Filter
+To refine your search, use the dropdown filters to sort by ratings, hours, WiFi availability, location, and amenities. 
+
+IMG
 
 # 2. Profile Page
 Displays favorites, reviews, allows users to reset their password, and photo for the respective user.
