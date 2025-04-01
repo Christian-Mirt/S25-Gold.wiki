@@ -24,9 +24,11 @@ An email will be sent to the address with a temporary password that can be used 
 ## 2.3 Sign-Up
 
 # 3. Photos Page
-## Upload Profile Photo
-## Add photo to review
+## 3.1 Upload Profile Photo
+## 3.2 Add photo to review
 
 # 4. Review Page
-## To submit a review
+## 4.1 Submit a review
+## 4.2 User submitted data
+## 4.3 Other submitted data
 
