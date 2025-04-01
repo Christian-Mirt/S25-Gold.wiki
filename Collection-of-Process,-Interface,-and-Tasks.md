@@ -1,6 +1,7 @@
 **Authors:** Kayla Tucker, Michael Evans
 
 # 1. Places Page
+To access the Places page, click on the **Places** tab in the header of the site.
 ## 1.1 Sorting: by rating, A-Z
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
