@@ -3,7 +3,7 @@
 # User Account
 ## Forgot Password
 
-To login without a password, enter your email into the sign in page and click forgot password
+To login without a password, enter your email into the sign in page and click _Forgot Password?_
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743542739/Screenshot_2025-04-01_at_5.19.30_PM_gnvswn.png)
 
