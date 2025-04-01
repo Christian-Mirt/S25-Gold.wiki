@@ -2,6 +2,13 @@
 
 # 1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
+
+IMG
+
+This will display the catalog of places on the left side of the page and more detailed information on the right side of the page about the place. This includes any amenities recorded and any reviews given on a place. To see the reviews for a specific place, click on the row of the table with the place you wish to view.
+
+IMG
+
 ## 1.1 Sorting: by rating, A-Z
 ## 1.2 Favorites
 To select a place you like, from your profile page, select "all places," select the heart, then back on the profile page. 
