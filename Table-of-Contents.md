@@ -1,5 +1,5 @@
 **Authors:** Kayla Tucker, 
 
 1. Home
-* introduction to the project
-* key features
+* Introduction to the project
+* Key features
