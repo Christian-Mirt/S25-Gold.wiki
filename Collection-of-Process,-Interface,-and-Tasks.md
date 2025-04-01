@@ -25,7 +25,6 @@ To remove a place, go to the "Your favorites" tab on your profile page and click
 
 ![](https://iili.io/3RMp5ba.png)
 
-IMG
 
 ## 1.3 Search by Filter
 To refine your search, use the dropdown filters to sort by ratings, hours, WiFi availability, location, and amenities. 
