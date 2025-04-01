@@ -39,8 +39,6 @@ IMG
 
 IMG 
 
-To add a place to your favorites, click the heart icon next to a place, then return to your profile page and select "Your Favorites." The place you selected should now appear in your favorites list.
-
 ## 2.2 Favorites
 ## 2.3 Sign-In
 ### Forgot Password
