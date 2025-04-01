@@ -3,16 +3,16 @@
 # 1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544176/Screenshot_2025-04-01_at_5.48.51_PM_jr9nps.png)
 
 This will display the catalog of places on the left side of the page and more detailed information on the right side of the page about the place. This includes any amenities recorded and any reviews given on a place. To see the reviews for a specific place, click on the row of the table with the place you wish to view.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544217/Screenshot_2025-04-01_at_5.50.07_PM_etod3d.png)
 
 ## 1.1 Sorting: by rating, A-Z
 To make the table display each place in order of overall rating, click on the table header titled **Rating**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending order respectively.
 
-IMG
+![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544343/Screenshot_2025-04-01_at_5.51.24_PM_xr1zyk.png)
 
 To make the table display each place in alphabetical order, click on the table header title **Place**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending.
 
