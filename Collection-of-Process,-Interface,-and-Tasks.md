@@ -32,8 +32,17 @@ IMG
 
 # 2. Profile Page
 Displays favorites, reviews, allows users to reset their password, and photo for the respective user.
-## 2.1 Favorites
-## 2.2 Sign-In
+
+IMG
+
+## 2.1 Reset Password
+
+IMG 
+
+To add a place to your favorites, click the heart icon next to a place, then return to your profile page and select "Your Favorites." The place you selected should now appear in your favorites list.
+
+## 2.2 Favorites
+## 2.3 Sign-In
 ### Forgot Password
 
 To login without a password, enter your email into the sign in page and click _Forgot Password?_
