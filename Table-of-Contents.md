@@ -9,8 +9,9 @@
 * Reviews & Photos – Submit reviews, upload photos, and view user-submitted content.
 
 3. Glossary & Definitions page
-* This section defines key technical terms related to software development, productivity, and user experience for reference in the wiki.
+* Defines key technical terms related to software development, productivity, and user experience for reference in the wiki.
 
 4. References
+* Lists sources and references used throughout the wiki, covering topics like productivity, software development, user experience, and learning environments.
 
 5. Table of Contents
