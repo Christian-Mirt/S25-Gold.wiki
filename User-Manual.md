@@ -20,7 +20,8 @@ Productive Places is a web application designed to help users find optimal works
 
 By integrating these features, Productive Places aims to streamline the process of finding ideal work environments, saving users time and improving productivity.
 
-# 2 
+# 2. Collection of Process, Interface, and Tasks
+
 **Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami, Denise Dela Cruz, Chanze McDowell, Jake Carosi Primes
 
 # 1. Places Page
