@@ -106,7 +106,7 @@ An email will be sent to the address with a temporary password that can be used 
 
 To create an account, enter your first name, last name, email, and password in the sign-up form.
 
-### 2.2.5. Photos Page
+### 2.2.5. Photos
 #### 2.2.5.1 Upload Profile Photo
 
 From the Profile page, under the “Upload a Photo” section, click on “Choose File”
@@ -133,7 +133,7 @@ The photo uploaded should be displayed as the user’s new profile photo.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743548278/profile_photo_updated_a7ykci.png)
 
-### 2.2.6 Review Page
+### 2.2.6 Reviews
 #### 2.2.6.1 Submit a review
 To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
 
