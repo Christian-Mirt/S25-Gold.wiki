@@ -1,3 +1,5 @@
+**Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes, Michael Evans, Yomna Elmousalami, Christian Mirt
+
 # 1. Home
 
 **Authors:** Kayla Tucker, Chanze McDowell, Jake Carosi Primes, Michael Evans, Yomna Elmousalami
