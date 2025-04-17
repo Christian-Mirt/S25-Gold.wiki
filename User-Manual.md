@@ -24,7 +24,7 @@ By integrating these features, Productive Places aims to streamline the process 
 
 **Authors:** Kayla Tucker, Michael Evans, Christain Mirt, Yomna Elmousalami, Denise Dela Cruz, Chanze McDowell, Jake Carosi Primes
 
-# 2.1. Places Page
+## 2.1. Places Page
 To access the Places page, click on the **Places** tab in the header of the site.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544176/Screenshot_2025-04-01_at_5.48.51_PM_jr9nps.png)
@@ -51,7 +51,7 @@ To refine your search, use the dropdown filters to sort by ratings, hours, WiFi 
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544513/Screenshot_2025-04-01_at_5.55.04_PM_fjcnrw.png)
 
-# 2.2. Profile Page
+## 2.2. Profile Page
 Displays favorites, reviews, allows users to reset their password, and a photo for the respective user.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545532/profile_no_photo_huelxt.png)
@@ -104,7 +104,7 @@ An email will be sent to the address with a temporary password that can be used 
 
 To create an account, enter your first name, last name, email, and password in the sign-up form.
 
-# 2.3. Photos Page
+## 2.3. Photos Page
 ## 2.3.1 Upload Profile Photo
 
 From the Profile page, under the “Upload a Photo” section, click on “Choose File”
@@ -131,7 +131,7 @@ The photo uploaded should be displayed as the user’s new profile photo.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743548278/profile_photo_updated_a7ykci.png)
 
-# 2.4. Review Page
+## 2.4. Review Page
 ## 2.4.1 Submit a review
 To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
 
