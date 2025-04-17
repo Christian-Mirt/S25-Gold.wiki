@@ -35,20 +35,20 @@ This will display the catalog of places on the left side of the page and more de
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544217/Screenshot_2025-04-01_at_5.50.07_PM_etod3d.png)
 
-### 2.1.1 Sorting: by rating, A-Z
+### 2.1.1. Sorting: by rating, A-Z
 To make the table display each place in order of overall rating, click on the table header titled **Rating**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending order respectively.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544343/Screenshot_2025-04-01_at_5.51.24_PM_xr1zyk.png)
 
 To make the table display each place in alphabetical order, click on the table header title **Place**. The arrow next to the header will face up or down which corresponds to whether the table is sorting from ascending or descending.
 
-### 2.1.2 Favorites
+### 2.1.2. Favorites
 To select a place you like, from your profile page, select "all places," and select the heart.
 
 ![](https://iili.io/3RMpaWv.png)
 
 
-### 2.1.3 Search by Filter
+### 2.1.3. Search by Filter
 To refine your search, use the dropdown filters to sort by ratings, hours, WiFi availability, location, and amenities. 
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544513/Screenshot_2025-04-01_at_5.55.04_PM_fjcnrw.png)
@@ -58,7 +58,7 @@ Displays favorites, reviews, allows users to reset their password, and a photo f
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545532/profile_no_photo_huelxt.png)
 
-### 2.2.1 Reset Password
+### 2.2.1. Reset Password
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743544694/Screenshot_2025-04-01_at_5.57.25_PM_xday44.png)
 
@@ -72,7 +72,7 @@ Click the “Reset Password” button
 
 (Once you're done is will let you go back to the login page to test your password)
 
-### 2.2.2 Favorites
+### 2.2.2. Favorites
 
 On your profile page, select "Your favorites." Any place you select should appear in your favorites list.
 
@@ -84,13 +84,13 @@ If you want to remove the place from your favorites, you can simply click the re
 
 ![](https://iili.io/3RMp5ba.png)
 
-### 2.2.3 Sign-In
+### 2.2.3. Sign-In
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545022/Screenshot_2025-04-01_at_6.03.36_PM_qs0gis.png)
 
 To log in, enter your email address and password in the provided fields.
 
-#### 2.2.3.1 Forgot Password
+#### 2.2.3.1. Forgot Password
 
 To login without a password, enter your email into the sign in page and click _Forgot Password?_
 
@@ -100,14 +100,14 @@ An email will be sent to the address with a temporary password that can be used 
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743542739/Screenshot_2025-04-01_at_5.20.53_PM_nqbk1c.png)
 
-### 2.2.4 Sign-Up
+### 2.2.4. Sign-Up
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545065/Screenshot_2025-04-01_at_6.04.20_PM_uyjpd2.png)
 
 To create an account, enter your first name, last name, email, and password in the sign-up form.
 
 ### 2.2.5. Photos
-#### 2.2.5.1 Upload Profile Photo
+#### 2.2.5.1. Upload Profile Photo
 
 From the Profile page, under the “Upload a Photo” section, click on “Choose File”
 
@@ -133,8 +133,8 @@ The photo uploaded should be displayed as the user’s new profile photo.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743548278/profile_photo_updated_a7ykci.png)
 
-### 2.2.6 Reviews
-#### 2.2.6.1 Submit a review
+### 2.2.6. Reviews
+#### 2.2.6.1. Submit a review
 To submit a review, you first need to sign-in and navigate to the **Profile** page. On the right side of the page, there is a section to leave a review on a place.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545213/Screenshot_2025-04-01_at_6.06.04_PM_bx9rhv.png)
