@@ -98,7 +98,7 @@ An email will be sent to the address with a temporary password that can be used 
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743542739/Screenshot_2025-04-01_at_5.20.53_PM_nqbk1c.png)
 
-### 2.2.3 Sign-Up
+### 2.2.4 Sign-Up
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545065/Screenshot_2025-04-01_at_6.04.20_PM_uyjpd2.png)
 
