@@ -141,3 +141,5 @@ Using this form, you can find the place you would like to leave a review on by t
 In the content field of the form, you can leave a description of your experience with the place and include any specific information of what you liked and disliked about your experience. Below, you can also leave a 1-5 rating of the place in the rating field. Once you have finished your review, click on the submit button to save your review.
 
 ![](https://res.cloudinary.com/djzsspmpx/image/upload/v1743545543/Screenshot_2025-04-01_at_6.11.11_PM_z4s9hf.png)
+
+# 3. Glossary & Definitions page
