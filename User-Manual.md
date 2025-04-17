@@ -88,7 +88,7 @@ If you want to remove the place from your favorites, you can simply click the re
 
 To log in, enter your email address and password in the provided fields.
 
-### Forgot Password
+### 2.2.3.1 Forgot Password
 
 To login without a password, enter your email into the sign in page and click _Forgot Password?_
 
