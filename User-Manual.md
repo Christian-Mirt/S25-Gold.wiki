@@ -18,3 +18,5 @@ Productive Places is a web application designed to help users find optimal works
 * Detailed Workspace Profiles – View comprehensive information on workspace amenities.
 
 By integrating these features, Productive Places aims to streamline the process of finding ideal work environments, saving users time and improving productivity.
+
+# Collection of Process, Interface, and Tasks
