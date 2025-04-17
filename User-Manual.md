@@ -187,3 +187,23 @@ Smallcombe, M. (2024, September 4). PostgreSQL vs MySQL: The critical difference
 Steinmetz, J., & Fishbach, A. (2021, February 1). We work harder when we know someone’s watching. Harvard Business Review. https://hbr.org/2020/05/we-work-harder-when-we-know-someones-watching
 
 Team Gold. (2025, February 19). Lab 1 – Productive Places Description. Retrieved March, 26 from https://canvas.odu.edu/courses/177514/assignments/2615332 
+
+# 5. Table of Contents
+
+**Authors:** Kayla Tucker, Jake Carosi Primes and Michael Evans, Yomna Elmousalami
+
+**1. Home**
+* Introduction to the project
+* Key features
+
+**2. Collection of Process, Interface, and Task pages**
+* Places & Profile Management – Explore, sort, and favorite places, manage your profile, reset your password, and update your profile photo.
+* Reviews & Photos – Submit reviews, upload photos, and view user-submitted content.
+
+**3. Glossary & Definitions page**
+* Defines key technical terms related to software development, productivity, and user experience for reference in the wiki.
+
+**4. References**
+* Lists sources and references used throughout the wiki, covering topics like productivity, software development, user experience, and learning environments.
+
+**5. Table of Contents (🗺️📍 You are here!)**
